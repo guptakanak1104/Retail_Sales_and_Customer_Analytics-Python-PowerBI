@@ -21,26 +21,28 @@ This project focuses on analysing retail sales data and customer information to 
 - **Power BI:** Interactive dashboards and reporting.
 - **Excel/CSV:** Data storage and source datasets.
 
+## Python Analysis
 ### 1. Sales & Customer Behaviour Analysis
 
-This analysis combines sales, customer and product datasets to examine retail performance and customer purchasing behaviour.
+This analysis combines sales, customer, and product datasets to examine retail performance and understand customer purchasing behaviour.
 
-Key activities:
+**Key Activities:**
 - Data inspection and cleaning.
 - Data merging and transformation.
-- Revenue and sales analysis.
-- Customer and product analysis.
-- Exploratory data analysis and visualisation.
+- Sales and revenue analysis.
+- Customer purchasing behaviour analysis.
+- Product and category performance analysis.
+- Exploratory Data Analysis (EDA) and visualisation.
 
 ### 2. Customer Acquisition Analysis
 
-This analysis focuses on customer registration data to understand customer acquisition patterns.
+This analysis focuses on customer registration data to understand customer acquisition patterns and identify trends in new customer signups.
 
-Key activities:
+**Key Activities:**
 - Customer signup trend analysis.
 - Regional signup analysis.
 - Customer demographic analysis.
-- Subscription plan distribution.
+- Subscription plan distribution analysis.
 - Data visualisation.
 
 ## Power BI Dashboard
